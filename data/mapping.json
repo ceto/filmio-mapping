@@ -1,6 +1,6 @@
 {
 "version":1,
-"generated":"2026-12-07T04:11:50Z",
+"generated":"2026-12-14T04:09:52Z",
 "items":{
 "a1e9sawt1msg0ll7bpv72qpe":{
 "type":"movie",
@@ -105,7 +105,8 @@
 "tmdb":29004,
 "imdb":"tt0398237",
 "imdbRating":6.0,
-"imdbVotes":1923
+"imdbVotes":1923,
+"rottenTomatoes":89
 },
 "aragjmeas68iuc1xpxsirzus":{
 "type":"movie",
@@ -1132,7 +1133,7 @@
 "tmdb":90130,
 "imdb":"tt1194577",
 "imdbRating":6.5,
-"imdbVotes":2792,
+"imdbVotes":2812,
 "rottenTomatoes":44
 },
 "flaxyzsou1ykotg1o3zi945u":{
@@ -1192,7 +1193,7 @@
 "tmdb":399056,
 "imdb":"tt5855772",
 "imdbRating":6.2,
-"imdbVotes":4880
+"imdbVotes":4912
 },
 "fvploct9jj2hxqefdqy347ot":{
 "type":"movie",
@@ -1995,7 +1996,8 @@
 "tmdb":49978,
 "imdb":"tt0096863",
 "imdbRating":7.1,
-"imdbVotes":2047
+"imdbVotes":2047,
+"rottenTomatoes":100
 },
 "j8vovo5kekovdrnyrv0zl0je":{
 "type":"movie",
@@ -2010,6 +2012,10 @@
 "imdb":"tt0077165",
 "imdbRating":7.2,
 "imdbVotes":397
+},
+"jbke49q7ku18124tl18tx6bz":{
+"type":"movie",
+"tmdb":1618387
 },
 "jchffaw6pjxeqawibrb2lplb":{
 "type":"tvshow",
@@ -2287,7 +2293,7 @@
 "tmdb":836563,
 "imdb":"tt14776894",
 "imdbRating":6.3,
-"imdbVotes":703,
+"imdbVotes":709,
 "rottenTomatoes":100
 },
 "krb1tnm7vsmn999ra8ovrvoc":{
@@ -2575,7 +2581,7 @@
 "tmdb":254005,
 "imdb":"tt2474310",
 "imdbRating":6.8,
-"imdbVotes":5218
+"imdbVotes":5259
 },
 "m3vzjarer4umckm1y8msvvx2":{
 "type":"movie",
@@ -3034,7 +3040,8 @@
 "tmdb":488756,
 "imdb":"tt7240516",
 "imdbRating":7.9,
-"imdbVotes":540
+"imdbVotes":540,
+"rottenTomatoes":89
 },
 "o41k3gljfemknk4mclo9exkb":{
 "type":"movie",
@@ -3222,7 +3229,7 @@
 "tmdb":1054283,
 "imdb":"tt30142288",
 "imdbRating":6.9,
-"imdbVotes":266
+"imdbVotes":276
 },
 "oxtczjz5sjj83z6s263aet76":{
 "type":"movie",
@@ -4081,7 +4088,7 @@
 "tmdb":22501,
 "imdb":"tt0084315",
 "imdbRating":7.3,
-"imdbVotes":7728,
+"imdbVotes":7874,
 "rottenTomatoes":100
 },
 "sy1h6vnetm5zx65ly1uz5qj6":{
@@ -4409,6 +4416,10 @@
 "imdbRating":7.5,
 "imdbVotes":4064,
 "rottenTomatoes":95
+},
+"ufic5rtf53ojuxyvmhtlfz56":{
+"type":"movie",
+"tmdb":482956
 },
 "ufrkpoimcckejat7b0s22mnk":{
 "type":"movie",
@@ -5401,6 +5412,13 @@
 "imdb":"tt0179955",
 "imdbRating":8.3,
 "imdbVotes":10960
+},
+"z7t5xjg1uxkw4a5j5pq5d4ma":{
+"type":"movie",
+"tmdb":1355278,
+"imdb":"tt9105364",
+"imdbRating":7.7,
+"imdbVotes":97
 },
 "z8odonkuh4rnc2mtyov6ipdc":{
 "type":"movie",
